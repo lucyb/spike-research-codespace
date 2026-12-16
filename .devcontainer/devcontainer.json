@@ -36,7 +36,10 @@
                 "python.defaultInterpreterPath": "./venv/bin/python",
                 "python.terminal.activateEnvInCurrentTerminal": true,
                 "python.terminal.activateEnvironment": true,
-                "window.autoDetectColorScheme": true
+                "window.autoDetectColorScheme": true,
+                "remote.autoForwardPorts": true,
+                "remote.forwardOnOpen": true,
+                "remote.localPortHost": "localhost"
             }
         }
     },
